@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Mein 30. Geburtstag",
+    "date": "13-04-2027",
+    "time": "18:00",
+    "location": "Gasthof zum Hauermandl",
+    "description": "Ich werde 30. Das müssen wir feiern!",
+    "status": "geplant",
+    "tags": ["Party", "Familie", "Freunde"],
+    "image": "./00_images/Events/Geburtstag.jpg",
+    "participants": [
+      { "id": 1, "rsvp": "zugesagt" },
+      { "id": 2, "rsvp": "unentschlossen" },
+      { "id": 8, "rsvp": "noch_nicht_gewaehlt" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Spieleabend",
+    "date": "24-04-2026",
+    "time": "19:00",
+    "location": "Bei mir zuhause",
+    "description": "Bringt gerne eure Lieblingsspiele mit!",
+    "status": "geplant",
+    "tags": ["Freunde", "Spiele"],
+    "image": "./00_images/Events/Spieleabend.jpg",
+    "participants": [
+      { "id": 1, "rsvp": "abgesagt" },
+      { "id": 5, "rsvp": "zugesagt" },
+      { "id": 7, "rsvp": "noch_nicht_gewaehlt" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Sommer Grillerei",
+    "date": "20-07-2026",
+    "time": "15:00",
+    "location": "Bei mir zuhause",
+    "description": "Grillerei in meinem Garten.",
+    "status": "geplant",
+    "tags": ["Outdoor", "Sommer"],
+    "image": "./00_images/Events/Grillerei.jpg",
+    "participants": [
+      { "id": 3, "rsvp": "zugesagt" },
+      { "id": 2, "rsvp": "abgesagt" },
+      { "id": 10, "rsvp": "unentschlossen" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Poolparty",
+    "date": "10-08-2026",
+    "time": "15:00",
+    "location": "Bei mir zuhause",
+    "description": "Poolparty inklusive Drinks.",
+    "status": "geplant",
+    "tags": ["Outdoor", "Sommer"],
+    "image": "./00_images/Events/Poolparty.jpg",
+    "participants": [
+      { "id": 3, "rsvp": "noch_nicht_gewaehlt" },
+      { "id": 2, "rsvp": "zugesagt" },
+      { "id": 10, "rsvp": "unentschlossen" },
+      { "id": 5, "rsvp": "abgesagt" },
+      { "id": 4, "rsvp": "zugesagt" }
+    ]
+  }
+]

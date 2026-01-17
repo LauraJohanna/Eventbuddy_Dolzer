@@ -1,0 +1,46 @@
+// _buttons.scss
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: var(--shadow-glow);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px); // wird um 2 Pixel nach oben verschoben
+}
+
+.btn-secondary {
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background: var(--color-dark-800);
+  border: 1px solid var(--color-dark-700);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.btn-secondary:hover {
+  background: var(--color-dark-700);
+}
+
+.btn-outline {
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  color: var(--color-primary);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: rgba(220, 38, 38, 0.1);
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Lisa",
+    "phone": "+43 699 12345678",
+    "avatar": "./00_images/Profilbilder/Lisa.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Larissa",
+    "phone": "+43 650 98765432",
+    "avatar": "./00_images/Profilbilder/Larissa.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Melanie",
+    "phone": "+43 660 11223344",
+    "avatar": "./00_images/Profilbilder/Melanie.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Mona",
+    "phone": "+43 676 55667788",
+    "avatar": "./00_images/Profilbilder/Mona.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Julia",
+    "phone": "+43 670 99887766",
+    "avatar": "./00_images/Profilbilder/Julia.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Felix",
+    "phone": "+43 664 44556677",
+    "avatar": "./00_images/Profilbilder/Felix.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Mateo",
+    "phone": "+43 680 22113344",
+    "avatar": "./00_images/Profilbilder/Mateo.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Dorothea",
+    "phone": "+43 677 33445566",
+    "avatar": "./00_images/Profilbilder/Dorothea.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Anna",
+    "phone": "+43 681 77889900",
+    "avatar": "./00_images/Profilbilder/Anna.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Chiara",
+    "phone": "+43 699 33442211",
+    "avatar": "./00_images/Profilbilder/Chiara.jpg"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "chat-ui-scss",
+  "private": true,
+  "scripts": {
+    "dev": "sass --watch 01_styles/main.scss:01_styles/main.css --source-map",
+    "build": "sass 01_styles/main.scss:01_styles/main.css --no-source-map --style=compressed"
+  },
+  "devDependencies": {
+    "sass": "^1.97.0"
+  }
+}

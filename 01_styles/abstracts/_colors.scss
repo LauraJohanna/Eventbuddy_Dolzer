@@ -1,0 +1,33 @@
+// _colors.scss
+// Alles, was man in :root definiert,
+// kann man überall im CSS/SCSS mit var(--...) verwenden.
+
+:root {
+  --color-primary: #dc2626;
+  --color-primary-hover: #b91c1c;
+  --color-primary-bg: rgba(220, 38, 38, 0.2);
+
+  --color-bg-main: #09090b;
+  --color-bg-card: #18181b;
+  --color-bg-input: #09090b;
+  --color-border: #27272a;
+
+  --color-dark-950: #09090b;
+  --color-dark-900: #18181b;
+  --color-dark-800: #27272a;
+  --color-dark-700: #3f3f46;
+
+  --color-text-main: #f4f4f5;
+  --color-text-muted: #a1a1aa;
+
+  --color-success: #22c55e;
+
+  --font-family: "Manrope", sans-serif;
+
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+
+  --shadow-glow: 0 0 25px -5px rgba(220, 38, 38, 0.15);
+  --shadow-card: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,266 @@
+// _participants.scss
+
+.table-container {
+  background-color: var(--color-dark-900);
+  border: 1px solid var(--color-dark-800);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  background-color: rgba(9, 9, 11, 0.5);
+  padding: 20px 32px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--color-dark-800);
+}
+
+td {
+  padding: 20px 32px;
+  border-bottom: 1px solid var(--color-dark-800);
+  color: #ffffff;
+  font-size: 14px;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:hover td {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.user-cell {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cell-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid var(--color-dark-700);
+}
+
+
+// Gästeliste im Drawer
+.guest-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-dark-800);
+}
+
+.guest-count {
+  background: var(--color-primary);
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.add-guest-wrapper {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.select-input {
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--color-dark-950);
+  border: 1px solid var(--color-dark-800);
+  color: #ffffff;
+  border-radius: var(--radius-md);
+  appearance: none;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.btn-add-inline {
+  position: absolute;
+  right: 8px;
+  top: 6px;
+  padding: 6px 12px;
+  background: var(--color-dark-800);
+  border: none;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+}
+
+.guest-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background: rgba(9, 9, 11, 0.5);
+  border: 1px solid var(--color-dark-800);
+  margin-bottom: 8px;
+}
+
+.guest-item:hover {
+  border-color: var(--color-dark-700);
+}
+
+.guest-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.guest-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  object-fit: cover;
+  filter: grayscale(100%);
+}
+
+.guest-name {
+  font-size: 14px;
+  font-weight: 700;
+  display: block;
+}
+
+.guest-status {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.status-green { color: var(--color-success); }
+.status-gray { color: var(--color-text-muted); }
+
+.participant-table .user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.participant-table .user-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.participant-table .participant-action-btn {
+  height: 36px;
+  padding: 0 14px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.participant-table .participant-action-btn:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.participant-table .participant-action-btn:focus-visible {
+  outline: 2px solid rgba(220, 38, 38, 0.55);
+  outline-offset: 2px;
+}
+
+.participant-table .participant-action-btn:last-child {
+  border-color: rgba(220, 38, 38, 0.25);
+  background: rgba(220, 38, 38, 0.08);
+}
+
+.participant-table .participant-action-btn:last-child:hover {
+  background: rgba(220, 38, 38, 0.12);
+  border-color: rgba(220, 38, 38, 0.32);
+}
+
+// RSVP Status im Drawer
+
+.guest-status.rsvp {
+  display: inline-flex;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.82);
+}
+
+.rsvp--yes {
+  background: rgba(34,197,94,0.14);
+  border-color: rgba(34,197,94,0.26);
+  color: rgba(34,197,94,0.95);
+}
+
+.rsvp--no {
+  background: rgba(220,38,38,0.14);
+  border-color: rgba(220,38,38,0.28);
+  color: rgba(220,38,38,0.95);
+}
+
+.rsvp--maybe {
+  background: rgba(245,158,11,0.16);
+  border-color: rgba(245,158,11,0.30);
+  color: rgba(245,158,11,0.95);
+}
+
+.rsvp--none {
+  background: rgba(161,161,170,0.12);
+  border-color: rgba(161,161,170,0.22);
+  color: rgba(161,161,170,0.95);
+}
+
+// Entfernungsbutton im Drawer
+.guest-remove-btn,
+.btn-unassign {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.92);
+
+  font-size: 18px;
+  line-height: 1;
+}
+
+.guest-remove-btn:hover,
+.btn-unassign:hover {
+  background: rgba(220, 38, 38, 0.12);
+  border-color: rgba(220, 38, 38, 0.28);
+  color: var(--color-primary);
+}
+
+
+
+

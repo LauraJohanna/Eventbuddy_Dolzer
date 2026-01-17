@@ -1,0 +1,55 @@
+// _filters.scss
+
+.filter-bar {
+  display: flex;
+  gap: 16px;
+  background-color: var(--color-dark-900);
+  border: 1px solid var(--color-dark-800);
+  padding: 8px;
+  border-radius: var(--radius-lg);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filter-select {
+  padding: 10px 16px;
+  background-color: var(--color-dark-950);
+  border: 1px solid var(--color-dark-800);
+  border-radius: var(--radius-md);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  outline: none;
+  min-width: 130px;
+}
+
+.search-wrapper {
+  flex: 1;
+  position: relative;
+  min-width: 200px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%); // nach oben um 50 % seiner eigenen Höhe
+  color: var(--color-text-muted);
+  width: 16px;
+  height: 16px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 16px 10px 44px;
+  background-color: var(--color-dark-950);
+  border: 1px solid var(--color-dark-800);
+  border-radius: var(--radius-md);
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: var(--color-primary);
+}

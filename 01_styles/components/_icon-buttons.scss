@@ -1,0 +1,28 @@
+// _icon-buttons.scss
+
+.btn-icon {
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  border: none;
+  transition: var(--transition);
+}
+
+.btn-icon:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+// Kleine Icons (16px) in Buttons
+.icon-16 {
+  width: 16px;
+  height: 16px;
+  display: block;
+  object-fit: contain;
+
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+}
+
+.btn-icon:hover .icon-16 {
+  opacity: 1;
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125.25 111.43">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 6px;
+      }
+    </style>
+  </defs>
+  <g id="Ebene_1-2" data-name="Ebene 1">
+    <g>
+      <line class="cls-1" x1="20.18" y1="17.61" x2="34.3" y2="17.61"/>
+      <line class="cls-1" x1="43.77" y1="17.61" x2="57.89" y2="17.61"/>
+      <line class="cls-1" x1="67.37" y1="17.61" x2="81.48" y2="17.61"/>
+      <line class="cls-1" x1="90.96" y1="17.61" x2="105.08" y2="17.61"/>
+      <path class="cls-1" d="M114.55,17.61h1.38c3.49,0,6.32,2.83,6.32,6.32v78.19c0,3.49-2.83,6.32-6.32,6.32H9.32c-3.49,0-6.32-2.83-6.32-6.32V23.93c0-3.49,2.83-6.32,6.32-6.32h1.38"/>
+      <g>
+        <rect class="cls-1" x="10.7" y="3" width="9.48" height="27.25"/>
+        <rect class="cls-1" x="34.3" y="3" width="9.48" height="27.25"/>
+        <rect class="cls-1" x="57.89" y="3" width="9.48" height="27.25"/>
+        <rect class="cls-1" x="81.48" y="3" width="9.48" height="27.25"/>
+        <rect class="cls-1" x="105.08" y="3" width="9.48" height="27.25"/>
+      </g>
+    </g>
+  </g>
+</svg>

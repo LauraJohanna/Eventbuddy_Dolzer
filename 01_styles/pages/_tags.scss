@@ -1,0 +1,104 @@
+// _tags.scss
+
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.tag {
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--color-dark-950);
+  border: 1px solid var(--color-dark-800);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tag:hover {
+  background: var(--color-dark-800);
+  color: #ffffff;
+  border-color: var(--color-text-muted);
+}
+
+// Kleine Tags in Event Cards
+.tag--small {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #aaa;
+}
+
+// Tag Eingabe im Drawer
+.tag-add-input {
+  width: 120px;
+  background: transparent;
+  border: 1px dashed var(--color-text-muted);
+  color: white;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  outline: none;
+}
+
+.tag-add-input:focus {
+  border-color: var(--color-primary);
+}
+
+// Tag Manager Seite
+.tag-manager-add {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tag-manager-add input {
+  flex: 1;
+  padding: 10px;
+  background-color: var(--color-dark-950);
+  border: 1px solid var(--color-dark-800);
+  border-radius: var(--radius-md);
+  color: #ffffff;
+  outline: none;
+}
+
+.tag-manager-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tag-manager-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: var(--color-dark-900);
+  border: 1px solid var(--color-dark-800);
+  border-radius: var(--radius-md);
+}
+
+.tag-manager-item span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.tag-manager-item button {
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+}
+
+.tag-manager-item button:hover {
+  color: var(--color-primary);
+}
